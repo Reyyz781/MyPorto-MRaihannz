@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio - mraihannz</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="container">
+    <!-- Navbar -->
+    <header class="nav">
+      <div class="brand">Port<span>folio</span></div>
+      <nav class="links">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact Me</a>
+        <a class="cta" href="#follow">Follow Me</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <main class="hero" id="home">
+      <div class="hero-left">
+        <p class="intro-small">Hello, my name is</p>
+        <h1 class="name">Muhamad <span class="accent">Raihan</span> Nur Zam Zam</h1>
+        <p class="subtitle">I am a student at Mandiri University, Information Systems Study Program, Faculty of Engineering, undergraduate level..</p>
+
+        <div class="socials" aria-label="social links">
+          <a href="mailto:muhammadraihannz45@gmail.com" title="Email">✉️</a>
+          <a href="https://wa.me/6283856012083" title="WhatsApp">💬</a>
+          <a href="https://instagram.com/mraihannnz" title="Instagram">📸</a>
+          <a href="https://github.com/Reyyz781/" title="GitHub">🐙</a>
+        </div>
+
+        <div class="btns">
+          <a class="btn-primary" href="#projects">Download CV</a>
+          <a class="btn-outline" href="#contact">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="blob">
+          <!-- Replace profile.jpg with your photo in the same folder to show it here -->
+          <img src="mee.png" alt="mraihannz photo" onerror="this.style.opacity='0.08'" />
+        </div>
+      </div>
+    </main>
+
+    <!-- About / Projects sections -->
+    <section class="section" id="about">
+      <h3>About Me</h3>
+      <p>Perkenalkan Nama saya Muhamad Raihan Nur Zam Zam, berasal dari Subang, Jawa Barat. Saat ini menempuh pendidikan S1 Sistem Informasi di Universitas Mandiri Subang. Saya fokus pada front-end, desain UI, dan pembuatan landing page responsif.</p>
+    </section>
+
+    <section class="section" id="projects">
+      <h3>Projects</h3>
+      <div class="projects">
+        <div class="project">
+          <h4>Situs Portofolio</h4>
+          <p>Desain dan implementasi portofolio personal dengan HTML/CSS/JS.</p>
+        </div>
+        <div class="project">
+          <h4>Landing Page Produk</h4>
+          <p>Landing page responsif dengan animasi kecil dan form kontak.</p>
+        </div>
+        <div class="project">
+          <h4>Demo Interaktif</h4>
+          <p>Beberapa demo CSS dan komponen UI yang dapat digunakan ulang.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h3>Contact</h3>
+      <p>Email: <strong>muhammadraihannz45@gmail.com</strong></p>
+      <p>Whatsapp: <strong>+62 838-5601-2083</strong></p>
+      <p>Instagram: <strong>@mraihannnz</strong></p>
+      <p>GitHub: <strong>@Reyzz781</strong></p>
+      <p><a class="btn-outline" href="index.html">Logout</a></p>
+    </section>
+
+    <footer class="footer">&copy; <span id="year2"></span> mraihannz</footer>
+  </div>
+
+  <script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+</body>
+</html>
